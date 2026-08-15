@@ -1,0 +1,12 @@
+{
+  "name": "good-life-fitness-motera",
+  "version": "1.0.0",
+  "description": "Premium cinematic website for Good Life Fitness Motera, Ahmedabad.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
